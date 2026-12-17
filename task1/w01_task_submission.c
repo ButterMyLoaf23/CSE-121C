@@ -1,5 +1,12 @@
 #include <stdio.h>
 
+/* Adds two whole numbers and returns the total. */
+int total(int first, int second)
+{
+    int result = first + second;
+    return result;
+}
+
 int main(void)
 {
     /* Task 1: Ask the user for an integer and print it. */
@@ -31,10 +38,15 @@ int main(void)
     int first = 0;
     int second = 0;
     int smaller = 0;
+    int result = 0;
 
     printf("Enter two whole numbers: ");
     /*%d puts in the whole numbers based off what you put for the first and second numbers*/
     scanf("%d %d", &first, &second);
+
+    /* Call total with the two numbers entered by the user. */
+    result = total(first, second);
+    printf("The total of the two numbers is %d.\n", result);
 
     if (first < second) {
         smaller = first;
